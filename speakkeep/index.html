@@ -1,74 +1,453 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-Hans">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SpeakKeep — Voice Notes</title>
-<meta name="description" content="SpeakKeep turns voice notes into searchable, organised text on your iPhone, iPad and Mac. No account, no subscription, no developer server.">
-<link rel="stylesheet" href="assets.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SpeakKeep 随口记 — 语音备忘录、录音记事本与录音转文字</title>
+  <meta name="description" content="SpeakKeep 随口记是一款适用于 iPhone、iPad 和 Mac 的语音备忘录与录音记事本 App。支持语音记事本、语音笔记本、录音转文字、搜索、编辑、语音续录、剪切、合并、替换、翻译和收藏；录音与转写优先在设备端完成，无账号、无广告。">
+  <meta name="keywords" content="语音备忘录,语音记事本,语音笔记本,备忘录,录音记事本,录音笔记本,录音,录音专家,语音续录,继续录音,录音转文字,语音转文字,录音编辑,音频编辑,录音合并,音频合并,录音剪切,音频剪切,录音替换,录音翻译,语音翻译,录音收藏,收藏夹,会议记录,采访录音,课堂录音,离线录音,隐私录音,本地转写,任务提取,标签,搜索录音,SpeakKeep">
+  <meta name="theme-color" content="#f7f8fb">
+  <meta name="application-name" content="SpeakKeep">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://chengwind198.github.io/appsite/speakkeep/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://chengwind198.github.io/appsite/speakkeep/">
+  <link rel="alternate" hreflang="en" href="https://chengwind198.github.io/appsite/speakkeep/en/">
+  <link rel="alternate" hreflang="x-default" href="https://chengwind198.github.io/appsite/speakkeep/">
+  <link rel="icon" href="assets/app-icon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/app-icon.png">
+  <link rel="preload" as="image" href="assets/images/zh-iphone-notes.png">
+  <link rel="stylesheet" href="assets/site.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SpeakKeep">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="SpeakKeep 随口记 — 语音备忘录、录音记事本与录音转文字">
+  <meta property="og:description" content="在 iPhone、iPad 与 Mac 上录音、转写、搜索、编辑、续录、剪切、合并、替换、翻译和收藏。无账号、无广告，音频不上传开发者服务器。">
+  <meta property="og:url" content="https://chengwind198.github.io/appsite/speakkeep/">
+  <meta property="og:image" content="https://chengwind198.github.io/appsite/speakkeep/assets/social-card-zh.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SpeakKeep iPhone 语音笔记界面">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SpeakKeep 随口记 — 语音备忘录、录音记事本与录音转文字">
+  <meta name="twitter:description" content="语音转文字、搜索、编辑、语音续录、剪切、合并、替换、翻译和收藏。">
+  <meta name="twitter:image" content="https://chengwind198.github.io/appsite/speakkeep/assets/social-card-zh.png">
 </head>
 <body>
-<main>
-  <header>
-    <p class="eyebrow">Voice notes, made searchable</p>
-    <h1>SpeakKeep</h1>
-    <p class="lead">Record a thought, keep the words, and find them later — with transcription and organisation done on your device.</p>
-    <nav>
-      <a href="support/">Support</a>
-      <a href="privacy/">Privacy Policy</a>
-      <a href="../">Apps</a>
-    </nav>
+  <a class="skip" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="shell nav">
+      <a class="brand" href="./" aria-label="SpeakKeep 首页">
+        <img src="assets/app-icon.png" width="34" height="34" alt="">
+        <span>SpeakKeep</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#workflow">工作流</a>
+        <a href="#modes">录音模式</a>
+        <a href="#faq">常见问题</a>
+        <a href="support/">支持</a>
+      </nav>
+      <a class="lang-button" href="en/" lang="en" hreflang="en" aria-label="Switch to English">EN</a>
+      <a class="header-cta" href="https://apps.apple.com/app/id6823888362" aria-label="在 App Store 下载 SpeakKeep">App Store 下载</a>
+    </div>
   </header>
 
-  <div class="card">
-    <strong>No account. No subscription. No developer server.</strong>
-    <p>Tap to record a meeting or hold to capture a quick thought. SpeakKeep turns it into an editable, searchable note, suggests tags and action items, and keeps every passage aligned with its audio.</p>
-  </div>
+  <main id="main">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">说出口的话，<em>留在文字里</em>。</h1>
+          <p>无论你在找语音备忘录、语音记事本、语音笔记本，还是想把会议、课堂与采访录音整理成录音记事本，SpeakKeep 都能把一段声音变成可搜索、可编辑的笔记。</p>
+          <div class="hero-actions">
+            <a class="download" href="https://apps.apple.com/app/id6823888362" aria-label="在 App Store 免费下载 SpeakKeep">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span><small>免费下载</small><span>在 App Store 获取</span></span>
+            </a>
+            <span class="platform">iPhone / iPad / Mac</span>
+          </div>
+        </div>
 
-  <h2>What SpeakKeep does</h2>
-  <div class="features">
-    <section class="feature">
-      <h3>Capture it your way</h3>
-      <p>Tap for longer sessions or hold for quick thoughts. Import existing recordings through the system share sheet or file picker, then work with them exactly like notes recorded in the app.</p>
+        <div class="proof-grid" aria-label="SpeakKeep 界面截图">
+          <div class="proof-card icon-tile">
+            <img src="assets/app-icon.png" width="170" height="170" alt="SpeakKeep App 图标">
+            <p>录音、文字、标签和任务都留在设备上。</p>
+          </div>
+          <figure class="proof-card">
+            <div class="proof-frame">
+              <img src="assets/images/zh-iphone-notes.png" width="1206" height="2622" alt="SpeakKeep iPhone 笔记首页，显示搜索结果和高亮转写文字" fetchpriority="high">
+            </div>
+            <figcaption class="proof-caption"><strong>说出口，就能找回来。</strong><br>标题、转写和标签一起搜索。</figcaption>
+          </figure>
+          <div class="proof-card">
+            <div class="proof-frame">
+              <img loading="lazy" src="assets/images/zh-iphone-modes.png" width="1206" height="2622" alt="SpeakKeep iPhone 七种录音模式界面">
+            </div>
+            <figcaption class="proof-caption"><strong>场景换了，模式也跟着换。</strong><br>为日常、会议、采访与音乐准备。</figcaption>
+          </div>
+          <figure class="proof-card">
+            <div class="proof-frame">
+              <img loading="lazy" src="assets/images/zh-iphone-detail.png" width="1206" height="2622" alt="SpeakKeep 音频详情页，转写、播放、标签和任务相互关联">
+            </div>
+            <figcaption class="proof-caption"><strong>文字不是录音的替身。</strong><br>点一句话，就从那一刻播放。</figcaption>
+          </figure>
+        </div>
+      </div>
     </section>
-    <section class="feature">
-      <h3>Turn speech into something you can search</h3>
-      <p>Transcribe in ten languages, search transcripts, tags and titles, and jump from any sentence to that moment in the recording. Spotlight can find your notes too.</p>
-    </section>
-    <section class="feature">
-      <h3>Keep the useful parts</h3>
-      <p>Get a summary, tag suggestions and action items from your own words. Tags reuse wording you already use, and nothing becomes a task until you confirm it.</p>
-    </section>
-    <section class="feature">
-      <h3>Edit without losing the source</h3>
-      <p>Fix a sentence while the original transcript and timestamps stay intact. Continue a recording, trim a clip, or remove a middle section into a new note.</p>
-    </section>
-    <section class="feature">
-      <h3>Share without leaving the app</h3>
-      <p>Copy text, share audio or MP3, create a shareable image, or batch export notes as TXT, Markdown or PDF.</p>
-    </section>
-    <section class="feature">
-      <h3>Keep your notes private</h3>
-      <p>Recordings and text stay on your device. There is no analytics, advertising or developer server. iCloud sync is optional, off by default, and stays in your own private iCloud account.</p>
-    </section>
-  </div>
 
-  <section lang="zh-Hans">
-    <h2>中文介绍</h2>
-    <p>SpeakKeep 把随口说出的话变成可搜索、可整理的语音笔记。录音、转写、搜索与整理都在你的设备上完成，不需要账号，也没有开发者服务器。</p>
-    <p>轻点适合会议、讲座和长口述，按住适合闪念、待办和灵感；已有录音也可以通过系统分享面板或文件选择器导入。转写支持十种语言，文字与音频逐段对齐，点任意一句即可从那一刻播放。转写完成后会自动生成摘要、标签建议和行动项建议；行动项只有在你确认之后才会创建。</p>
-    <p>你可以编辑转写、继续录制或修剪音频，也能按标签与时间范围批量导出 TXT、Markdown 和 PDF。iCloud 私有同步随买断提供、默认关闭，数据始终留在你自己的 iCloud 账户中。</p>
-    <p>支持 iPhone、iPad（iOS / iPadOS 18 或更高版本）与 Mac（macOS 14 或更高版本）。</p>
-  </section>
+    <section class="statement shell" id="workflow" aria-labelledby="workflow-title">
+      <div class="statement-grid">
+        <div><span class="section-kicker">从声音到笔记</span></div>
+        <div>
+          <h2 id="workflow-title">一条录音，不该停在“录完了”。</h2>
+          <p>SpeakKeep 把普通备忘录延伸成真正的录音笔记本：先转成保留时间戳的文字，再让你搜索、编辑、翻译和收藏，最后把需要的内容留下来。</p>
+          <div class="transform-visual" aria-hidden="true">
+            <div class="transform-wave" id="transform-wave"></div>
+            <div class="transcript-lines">
+              <span>00:18<b></b></span>
+              <span>00:42<b></b></span>
+              <span>01:06<b></b></span>
+            </div>
+          </div>
+          <div class="flow">
+            <div class="flow-step"><b>01</b><span>先说出来</span><p>轻点长录，按住快记，也可导入已有音频。</p></div>
+            <div class="flow-step"><b>02</b><span>变成文字</span><p>短录音走系统识别，长录音可选本地模型。</p></div>
+            <div class="flow-step"><b>03</b><span>找到那一句</span><p>从文字跳到原声，再从原声回到文字。</p></div>
+            <div class="flow-step"><b>04</b><span>整理成笔记</span><p>确认标签与任务建议，翻译或导出。</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <section id="feedback" class="feedback">
-    <h2>问题反馈</h2>
-    <p>遇到问题或有功能建议？欢迎在 GitHub 提交反馈。请附上应用版本、设备与系统版本、复现步骤和必要的截图，方便我们更快定位。请勿提交录音内容或其他敏感信息。</p>
-    <p lang="en">Found a problem or have a suggestion? Open a GitHub issue with your app version, device and system version, steps to reproduce, and screenshots if useful. Please do not include recordings or other sensitive information.</p>
-    <p><a class="button" href="https://github.com/chengwind198/appsite/issues/new">提交问题或建议 · Submit feedback</a></p>
-  </section>
+    <section class="modes" id="modes" aria-labelledby="modes-title">
+      <div class="shell">
+        <div class="modes-head">
+          <div>
+            <span class="section-kicker" style="color:#9ebcff">七种录音模式</span>
+            <h2 id="modes-title" style="margin-top:12px">每一种现场，都有自己的声音。</h2>
+          </div>
+          <p>不需要成为录音专家，也能根据现场选对模式。录音前可比较全部参数摘要；每个已保存的录音都会保留所用模式。</p>
+        </div>
+        <div class="mode-shot">
+          <img loading="lazy" src="assets/images/zh-iphone-modes.png" width="1206" height="2622" alt="SpeakKeep iPhone 录音模式设置和参数对比入口">
+        </div>
+        <div class="voice-strip" id="voice-strip" aria-hidden="true"></div>
+        <div class="mode-list">
+          <div class="mode"><span class="mode-index">01</span><h3>通用</h3><p>日常备忘，声音自然，兼容性好。</p><span class="mode-meta"><span class="mode-meter"></span></span></div>
+          <div class="mode"><span class="mode-index">02</span><h3>采证</h3><p>访谈与现场记录保留更多声音细节。</p><span class="mode-meta"><span class="mode-meter"></span></span></div>
+          <div class="mode"><span class="mode-index">03</span><h3>会议</h3><p>多人交谈与课堂讲授更清晰。</p><span class="mode-meta"><span class="mode-meter"></span></span></div>
+          <div class="mode"><span class="mode-index">04</span><h3>音乐</h3><p>朗读、唱歌与乐器减少语音处理。</p><span class="mode-meta"><span class="mode-meter"></span></span></div>
+          <figure class="mobile-mode-break"><img loading="lazy" src="assets/images/zh-iphone-modes.png" width="1206" height="2622" alt="SpeakKeep 录音模式界面"></figure>
+          <div class="mode"><span class="mode-index">05</span><h3>降噪</h3><p>适合车内、街道等持续噪声。</p><span class="mode-meta"><span class="mode-flag">iPhone</span><span class="mode-meter"></span></span></div>
+          <div class="mode"><span class="mode-index">06</span><h3>内录</h3><p>用麦克风收录扬声器播放的声音。</p><span class="mode-meta"><span class="mode-meter"></span></span></div>
+          <div class="mode"><span class="mode-index">07</span><h3>自定义</h3><p>自行设置声道、音质、采样率与格式。</p><span class="mode-meta"><span class="mode-meter"></span></span></div>
+        </div>
+      </div>
+    </section>
 
-  <footer>© 2026 SpeakKeep · <a href="privacy/">Privacy</a> · <a href="support/">Support</a></footer>
-</main>
+    <section class="editing shell" aria-labelledby="editing-title">
+      <div class="editing-grid">
+        <div class="editing-copy">
+          <span class="section-kicker">录音编辑</span>
+          <h2 id="editing-title">剪切、替换和合并，不改掉原始记录。</h2>
+          <p>语音续录、编辑、替换、剪切与修剪和合并都围绕真实音频发生。你可以生成新笔记，也可以按需要覆盖原笔记；替换与合并会保留原记录。</p>
+          <div class="edit-actions">
+            <div class="edit-action"><b>01</b><div><span>语音续录</span><p>在已有录音末尾接着说。</p></div></div>
+            <div class="edit-action"><b>02</b><div><span>替换</span><p>选中一段，重新说一遍，自动拼接。</p></div></div>
+            <div class="edit-action"><b>03</b><div><span>剪切 / 修剪</span><p>留下需要的片段或去掉中间部分。</p></div></div>
+            <div class="edit-action"><b>04</b><div><span>合并</span><p>按顺序合并 2–10 段，最长 60 分钟。</p></div></div>
+          </div>
+        </div>
+        <div class="editing-visual">
+          <figure>
+            <div class="frame"><img loading="lazy" src="assets/images/zh-iphone-detail.png" width="1206" height="2622" alt="SpeakKeep 音频详情和转写编辑界面"></div>
+            <figcaption>原文、时间戳和播放位置始终保持对应。</figcaption>
+          </figure>
+          <figure>
+            <div class="frame"><img loading="lazy" src="assets/images/zh-mac-notes.png" width="2560" height="1600" alt="SpeakKeep Mac 三栏工作区中的笔记和音频编辑"></div>
+            <figcaption>在 Mac 的三栏工作区里整理较长的笔记。</figcaption>
+          </figure>
+          <figure>
+            <div class="frame"><img loading="lazy" src="assets/images/zh-iphone-modes.png" width="1206" height="2622" alt="SpeakKeep 录音模式对比入口"></div>
+            <figcaption>录音模式与原始参数会随笔记保留。</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="translation" aria-labelledby="translation-title">
+      <div class="shell translation-grid">
+        <div class="translation-copy">
+          <span class="section-kicker">翻译与搜索</span>
+          <h2 id="translation-title" style="margin-top:14px">原文不动，换一种语言读。</h2>
+          <p>把转写译成另一种语言，在原文、译文和双语之间切换。原文与时间戳保持不变；搜索标题、转写和标签时，命中词会高亮。</p>
+          <div class="quote-line">
+            <strong>“先听见原话，再读懂它。”</strong>
+            <span>15 种界面与转写语言</span>
+          </div>
+        </div>
+        <div class="translation-shot">
+          <img loading="lazy" src="assets/images/zh-iphone-translation.png" width="1206" height="2622" alt="SpeakKeep 双语翻译界面，原文、译文和时间戳同时显示">
+        </div>
+      </div>
+    </section>
+
+    <section class="favorites shell" aria-labelledby="favorites-title">
+      <div class="favorites-grid">
+        <div class="favorites-copy">
+          <span class="section-kicker">收藏</span>
+          <h2 id="favorites-title" style="margin-top:14px">常用的那条，放在最容易找到的地方。</h2>
+          <p>在笔记列表左滑，或在详情页点击心形，就能把重要的语音备忘与录音笔记本加入收藏。在 iPhone、iPad 和 Mac 的收藏集合中，可以继续浏览、搜索、按日期筛选并快捷播放。</p>
+        </div>
+        <div class="favorites-list" aria-label="收藏的语音笔记示例">
+          <div class="favorite-row">
+            <span class="favorite-heart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.3 13a5.1 5.1 0 0 1 7.2-7.2l.5.5.5-.5a5.1 5.1 0 0 1 7.2 7.2L12 20.5Z"/></svg></span>
+            <div><div class="favorite-title">产品访谈：原文与双语转写</div><div class="favorite-meta">采访录音 / 已收藏</div></div>
+            <span class="favorite-date">今天</span>
+          </div>
+          <div class="favorite-row">
+            <span class="favorite-heart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.3 13a5.1 5.1 0 0 1 7.2-7.2l.5.5.5-.5a5.1 5.1 0 0 1 7.2 7.2L12 20.5Z"/></svg></span>
+            <div><div class="favorite-title">周会录音：任务与标签</div><div class="favorite-meta">会议记录 / 已编辑</div></div>
+            <span class="favorite-date">昨天</span>
+          </div>
+          <div class="favorite-row">
+            <span class="favorite-heart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.3 13a5.1 5.1 0 0 1 7.2-7.2l.5.5.5-.5a5.1 5.1 0 0 1 7.2 7.2L12 20.5Z"/></svg></span>
+            <div><div class="favorite-title">语音日记：灵感备忘</div><div class="favorite-meta">语音续录 / 已翻译</div></div>
+            <span class="favorite-date">12 月 3 日</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="devices shell" aria-labelledby="devices-title">
+      <div class="devices-head">
+        <div>
+          <span class="section-kicker">原生三端</span>
+          <h2 id="devices-title" style="margin-top:12px">手机里随手记，桌面上慢慢理。</h2>
+        </div>
+        <p>iPhone、iPad 和 Mac 都是原生 App。需要跨设备时，可主动开启私有 iCloud 同步；它默认关闭。</p>
+      </div>
+      <div class="device-stage">
+        <figure style="margin:0">
+          <div class="device-frame"><img loading="lazy" src="assets/images/zh-mac-notes.png" width="2560" height="1600" alt="SpeakKeep Mac 原生应用三栏工作区"></div>
+          <figcaption class="device-meta"><strong>Mac</strong><span>较大的三栏工作区</span></figcaption>
+        </figure>
+        <figure style="margin:0">
+          <div class="device-frame"><img loading="lazy" src="assets/images/zh-ipad-notes.png" width="2752" height="2064" alt="SpeakKeep iPad 原生应用笔记视图"></div>
+          <figcaption class="device-meta"><strong>iPad</strong><span>分栏阅读与播放</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="faq shell" id="faq" aria-labelledby="faq-title">
+      <div class="faq-grid">
+        <div>
+          <span class="section-kicker">常见问题</span>
+          <h2 id="faq-title" style="margin-top:12px">下载前，你可能想知道。</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>SpeakKeep 会上传我的录音吗？</summary>
+            <p>不会上传到开发者服务器。录音、转写、标签和任务保存在设备上；短录音使用设备端系统识别，长录音可选本地模型。只有在用户主动开启私有 iCloud 同步时，数据才进入用户自己的 iCloud 空间。</p>
+          </details>
+          <details>
+            <summary>需要账号或订阅吗？</summary>
+            <p>不需要注册或登录。SpeakKeep 免费下载，可选一次性买断；买断解除转写、语音结果保存和搜索额度，并获得更大的本地模型、设备端 AI 辅助整理与私有 iCloud 同步。</p>
+          </details>
+          <details>
+            <summary>SpeakKeep 适合做语音备忘录、语音记事本或录音笔记本吗？</summary>
+            <p>适合。它可以用作语音备忘录、语音记事本、语音笔记本、录音记事本和录音笔记本，把录音转成可搜索文字，再通过编辑、语音续录、剪切、合并、替换、翻译和收藏继续整理。它不会读取系统语音备忘录或其他 App 的资料库；导入需通过系统分享面板或文件选择器。</p>
+          </details>
+          <details>
+            <summary>不是录音专家，也能选择录音模式吗？</summary>
+            <p>可以。通用、采证、会议、音乐、降噪、内录和自定义七种模式都提供明确的场景说明与参数摘要，不需要成为录音专家也能按现场选择。</p>
+          </details>
+          <details>
+            <summary>支持哪些 Apple 设备？</summary>
+            <p>提供 iPhone、iPad 和 Mac 原生 App，最低支持 iOS / iPadOS 18 与 macOS 14。Apple Watch 可作为遥控入口。</p>
+          </details>
+          <details>
+            <summary>为什么长录音需要先初始化模型？</summary>
+            <p>短录音使用系统语音识别；较长录音使用本地长语音模型。模型首次初始化后即可在本机处理，系统会提前检查空间，并支持中断后续传。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="privacy shell" id="privacy">
+      <div class="privacy-panel">
+        <div>
+          <span class="section-kicker" style="color:#ffffff">隐私</span>
+          <h2 style="margin-top:14px">隐私不是一句设置，而是数据的去处。</h2>
+          <p>录音、转写、标签和任务保存在设备上。没有账号、没有广告、没有开发者服务器，音频不会上传到开发者服务器。</p>
+        </div>
+        <div class="privacy-list">
+          <svg class="privacy-route" viewBox="0 0 320 80" aria-hidden="true">
+            <path d="M30 40H110M210 40H290" fill="none" stroke="#dce8ff" stroke-width="2"/>
+            <circle cx="30" cy="40" r="18" fill="white"/>
+            <rect x="139" y="20" width="42" height="40" rx="10" fill="white"/>
+            <circle cx="290" cy="40" r="18" fill="#102958"/>
+            <path d="M190 40h20" fill="none" stroke="#dce8ff" stroke-width="2"/>
+            <path d="M165 29v22m-7-11h14" fill="none" stroke="#245ccf" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+          <div><strong>设备端转写</strong><span>短录音使用系统识别，长录音可选本地模型。</span></div>
+          <div><strong>没有开发者服务器</strong><span>音频不会上传到我们的服务器。</span></div>
+          <div><strong>iCloud 自愿开启</strong><span>同步默认关闭，开启后使用你自己的私有空间。</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta shell">
+      <div class="cta-panel">
+        <div>
+          <img class="cta-icon" src="assets/app-icon.png" width="76" height="76" alt="">
+          <h2>下一次开口，别让那句话白白过去。</h2>
+          <p>免费下载。需要更多转写、搜索与本地模型时，再作一次性解锁。</p>
+        </div>
+        <a class="download" href="https://apps.apple.com/app/id6823888362" aria-label="在 App Store 免费下载 SpeakKeep">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span><small>免费下载</small><span>在 App Store 获取</span></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <span>© 2026 SpeakKeep</span>
+      <nav aria-label="页脚">
+        <a href="support/#chinese-hans">支持</a>
+        <a href="privacy/#chinese-hans">隐私政策</a>
+        <a href="en/" lang="en" hreflang="en">English</a>
+        <a href="https://apps.apple.com/app/id6823888362">App Store</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://chengwind198.github.io/appsite/speakkeep/#website",
+        "url": "https://chengwind198.github.io/appsite/speakkeep/",
+        "name": "SpeakKeep",
+        "inLanguage": "zh-Hans"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://chengwind198.github.io/appsite/speakkeep/#app",
+        "name": "SpeakKeep 随口记",
+        "alternateName": "SpeakKeep: Voice Notes & Memos",
+        "operatingSystem": "iOS 18, iPadOS 18, macOS 14",
+        "applicationCategory": "ProductivityApplication",
+        "applicationSubCategory": "Voice Recorder",
+        "inLanguage": ["zh-Hans", "en"],
+        "downloadUrl": "https://apps.apple.com/app/id6823888362",
+        "image": "https://chengwind198.github.io/appsite/speakkeep/assets/app-icon.png",
+        "screenshot": [
+          "https://chengwind198.github.io/appsite/speakkeep/assets/images/zh-iphone-notes.png",
+          "https://chengwind198.github.io/appsite/speakkeep/assets/images/zh-iphone-modes.png",
+          "https://chengwind198.github.io/appsite/speakkeep/assets/images/zh-mac-notes.png"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "免费下载，可选一次性买断"
+        },
+        "featureList": [
+          "设备端录音与转写",
+          "搜索转写、标题和标签",
+          "语音续录、编辑、剪切、替换和合并音频",
+          "原文、译文与双语视图",
+          "收藏重要的语音备忘和录音笔记本",
+          "iPhone、iPad 和 Mac 原生应用",
+          "可选私有 iCloud 同步"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://chengwind198.github.io/appsite/speakkeep/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "SpeakKeep 会上传我的录音吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "不会上传到开发者服务器。录音、转写、标签和任务保存在设备上；短录音使用设备端系统识别，长录音可选本地模型。只有在用户主动开启私有 iCloud 同步时，数据才进入用户自己的 iCloud 空间。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "需要账号或订阅吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "不需要注册或登录。SpeakKeep 免费下载，可选一次性买断；买断解除转写、语音结果保存和搜索额度，并获得更大的本地模型、设备端 AI 辅助整理与私有 iCloud 同步。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "SpeakKeep 适合做语音备忘录、语音记事本或录音笔记本吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "适合。它可以用作语音备忘录、语音记事本、语音笔记本、录音记事本和录音笔记本，把录音转成可搜索文字，再通过编辑、语音续录、剪切、合并、替换、翻译和收藏继续整理。它不会读取系统语音备忘录或其他 App 的资料库；导入需通过系统分享面板或文件选择器。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "不是录音专家，也能选择录音模式吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "可以。通用、采证、会议、音乐、降噪、内录和自定义七种模式都提供明确的场景说明与参数摘要，不需要成为录音专家也能按现场选择。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "支持哪些 Apple 设备？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "提供 iPhone、iPad 和 Mac 原生 App，最低支持 iOS / iPadOS 18 与 macOS 14。Apple Watch 可作为遥控入口。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "为什么长录音需要先初始化模型？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "短录音使用系统语音识别；较长录音使用本地长语音模型。模型首次初始化后即可在本机处理，系统会提前检查空间，并支持中断后续传。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script>
+    (() => {
+      if (location.protocol === "file:") {
+        document.querySelectorAll('img[loading="lazy"]').forEach((image) => {
+          image.loading = "eager";
+          image.fetchPriority = "low";
+        });
+      }
+      const strip = document.querySelector("#voice-strip");
+      for (let index = 0; index < 48; index += 1) {
+        const bar = document.createElement("i");
+        const height = 10 + Math.round(Math.abs(Math.sin(index * 1.37) * Math.cos(index * .23)) * 74);
+        bar.style.setProperty("--h", `${height}px`);
+        bar.style.setProperty("--delay", `${(index % 9) * -.27}s`);
+        strip.appendChild(bar);
+      }
+      const transformWave = document.querySelector("#transform-wave");
+      for (let index = 0; index < 40; index += 1) {
+        const bar = document.createElement("i");
+        const height = 8 + Math.round(Math.abs(Math.sin(index * 1.29) * Math.cos(index * .31)) * 100);
+        bar.style.setProperty("--h", `${height}px`);
+        transformWave.appendChild(bar);
+      }
+    })();
+  </script>
 </body>
 </html>
